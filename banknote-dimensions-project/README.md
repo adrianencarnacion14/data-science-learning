@@ -2,6 +2,8 @@
 
 **Portfolio owner:** Adrián Enmanuel Encarnación Sánchez
 
+**Academic origin:** Cisco Networking Academy — Data Science coursework.
+
 ## Project overview
 
 Compare the physical dimensions of banknotes across currencies using descriptive statistics, paired scatter plots and a consistency classification.
@@ -23,7 +25,7 @@ Compare the physical dimensions of banknotes across currencies using descriptive
 - **19/42 (45.2%)** currencies vary in both dimensions; 14 (33.3%) have constant width only; 9 (21.4%) have both constant; none have constant length only.
 - 500 EUR is the largest note by area (**13,120 mm²**); 5,000 CZK is the longest (**170 mm**).
 
-![Analysis preview](preview.png)
+![Analysis preview](preview.svg)
 
 ## Methods and tools
 

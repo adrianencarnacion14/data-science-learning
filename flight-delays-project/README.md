@@ -2,6 +2,8 @@
 
 **Portfolio owner:** Adrián Enmanuel Encarnación Sánchez
 
+**Academic origin:** Cisco Networking Academy — Data Science coursework.
+
 ## Project overview
 
 Explore 2023 departure punctuality in Atlanta and compare weekday patterns with nationwide air travel demand.
@@ -24,7 +26,7 @@ Explore 2023 departure punctuality in Atlanta and compare weekday patterns with 
 - Friday has the highest average TSA volume (2.55 million); Tuesday the lowest (2.10 million).
 - The seven weekday averages have Pearson correlation **0.932**; this is descriptive, not causal.
 
-![Analysis preview](preview.png)
+![Analysis preview](preview.svg)
 
 ## Methods and tools
 

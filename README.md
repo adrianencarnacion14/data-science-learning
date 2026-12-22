@@ -1,7 +1,8 @@
 # Data Science & Analytics Portfolio
 
 **Adrián Enmanuel Encarnación Sánchez**  
-Systems Engineering student · Dominican Republic
+Systems Engineering student · Dominican Republic  
+Cisco Networking Academy — Data Science coursework
 
 This repository documents my data analytics learning journey through reproducible Python projects. The focus is turning data into defensible findings, communicating those findings clearly, and connecting them to business or operational decisions.
 
@@ -18,15 +19,15 @@ This repository documents my data analytics learning journey through reproducibl
 
 ### Operations analytics — Flight Delays
 
-[![Flight delay risk by scheduled weekday and departure hour](flight-delays-project/preview.png)](flight-delays-project/)
+[![Flight delay risk by scheduled weekday and departure hour](flight-delays-project/preview.svg)](flight-delays-project/)
 
 ### Consumer and inventory analytics — Coffee Survey
 
-[![Plant-milk assortment coverage and marginal gains](coffee-survey-project/preview.png)](coffee-survey-project/)
+[![Plant-milk assortment coverage and marginal gains](coffee-survey-project/preview.svg)](coffee-survey-project/)
 
 ### Statistical benchmarking — Banknote Dimensions
 
-[![Dominican peso, US dollar and euro banknote area comparison](banknote-dimensions-project/preview.png)](banknote-dimensions-project/)
+[![Dominican peso, US dollar and euro banknote area comparison](banknote-dimensions-project/preview.svg)](banknote-dimensions-project/)
 
 ## Skills demonstrated
 
@@ -41,4 +42,4 @@ This repository documents my data analytics learning journey through reproducibl
 
 Each featured project contains an executed notebook, its analysis data, dependency requirements, a project README, and the original dataset credits. Open the project README first for the findings, then the notebook for the code and calculations.
 
-The projects are based on course exercises. Flight Delays, Coffee Survey and Banknote Dimensions were reconstructed and extended for the portfolio with AI assistance. Original data and methodology credits are preserved in each project folder.
+The projects are based on Data Science coursework completed through Cisco Networking Academy. Flight Delays, Coffee Survey and Banknote Dimensions were reconstructed and extended for the portfolio with AI assistance. Original data and methodology credits are preserved in each project folder.

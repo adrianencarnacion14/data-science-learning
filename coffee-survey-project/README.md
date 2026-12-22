@@ -2,6 +2,8 @@
 
 **Portfolio owner:** Adrián Enmanuel Encarnación Sánchez
 
+**Academic origin:** Cisco Networking Academy — Data Science coursework.
+
 ## Project overview
 
 Use survey responses to evaluate product choices for a hypothetical plant-based specialty coffee shop. The analysis extends the starter exercise to sweeteners, brewing methods, drink choices, roast preferences and willingness to pay.
@@ -24,7 +26,7 @@ Use survey responses to evaluate product choices for a hypothetical plant-based 
 - Pour over: **72.9%** and espresso: **47.0%** of 1,067 complete brewing respondents.
 - Full survey: pourover leads favorite drinks (1,084/3,980), light roast leads roast preferences (1,778/3,940), and $8–$10 leads willingness-to-pay ranges (880/3,510).
 
-![Analysis preview](preview.png)
+![Analysis preview](preview.svg)
 
 ## Methods and tools
 
